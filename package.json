@@ -9,7 +9,7 @@
   },
   "dependencies": {
     "mustache": "^4.2.0",
-    "vue": "^3.2.31"
+    "vue": "^3.5.46"
   },
   "devDependencies": {
     "@types/mustache": "^4.1.2",
